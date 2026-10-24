@@ -1,0 +1,17 @@
+# EWA OS: Android System WebView (com.android.webview) iz Chromium koda
+target_os = "android"
+target_cpu = "x64"
+is_debug = false
+is_official_build = true
+is_chrome_branded = false
+use_official_google_api_keys = false
+proprietary_codecs = false
+ffmpeg_branding = "Chromium"
+enable_remoting = false
+chrome_pgo_phase = 0
+clang_use_default_sample_profile = false
+symbol_level = 0
+blink_symbol_level = 0
+v8_symbol_level = 0
+system_webview_package_name = "com.android.webview"
+android_channel = "stable"
