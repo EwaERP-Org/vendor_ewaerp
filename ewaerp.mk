@@ -4,6 +4,10 @@
 PRODUCT_PACKAGES += \
     Browser2
 
+# Applications removed from the image (see RemovePackages/Android.mk)
+PRODUCT_PACKAGES += \
+    RemovePackages
+
 # sqlite3 command line tool (AOSP external/sqlite, public domain)
 PRODUCT_PACKAGES += \
     sqlite3

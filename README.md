@@ -9,6 +9,7 @@ of the EWA ERP fork. It contains only configuration; everything is built from so
 * `ewaerp.mk` – product configuration (packages, properties)
 * `BoardConfigEwaerp.mk` – board configuration (kernel options)
 * `kernel/ewaerp.config` – kernel options applied on top of `android-x86_64_defconfig`
+* `RemovePackages/` – applications not installed (overrides)
 * `overlay/` – resource overlays: navigation bar in the middle, white wallpaper,
   default settings (no screen timeout, no lock screen), "Based on BlissOS" in About device
 
