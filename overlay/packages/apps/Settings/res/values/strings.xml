@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EWA Desktop OS: About device -->
+<resources>
+    <string name="bliss_version">Based on BlissOS (blisslabs.org)</string>
+    <string name="bliss_device">Device</string>
+    <string name="bliss_build_type">BlissOS build status</string>
+</resources>

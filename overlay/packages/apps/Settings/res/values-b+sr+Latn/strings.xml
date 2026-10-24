@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bliss_version">Zasnovano na BlissOS-u (blisslabs.org)</string>
+    <string name="bliss_device">Uređaj</string>
+    <string name="bliss_build_type">Status izgradnje BlissOS-a</string>
+</resources>

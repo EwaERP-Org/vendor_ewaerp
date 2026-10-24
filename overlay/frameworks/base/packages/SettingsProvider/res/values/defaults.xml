@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EWA Desktop OS: default settings (desktop in a virtual machine, kiosk) -->
+<resources>
+    <!-- The screen never turns off -->
+    <integer name="def_screen_off_timeout">2147483647</integer>
+    <bool name="def_stay_on_while_plugged_in">true</bool>
+    <!-- No lock screen -->
+    <bool name="def_lockscreen_disabled">true</bool>
+    <!-- No on-screen keyboard when a hardware keyboard is present -->
+    <bool name="def_show_ime_with_hard_keyboard">false</bool>
+</resources>

@@ -4,7 +4,23 @@
 PRODUCT_PACKAGES += \
     Browser2
 
-# Own signing keys (kept outside the source tree)
+# sqlite3 command line tool (AOSP external/sqlite, public domain)
+PRODUCT_PACKAGES += \
+    sqlite3
+
+# Resource overlays (navigation bar, wallpaper, default settings, About device)
+PRODUCT_PACKAGE_OVERLAYS += vendor/ewaerp/overlay
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/ewaerp/overlay
+
+# Defaults: no PC mode (BoringdroidManager defaults to true when unset),
+# Serbian (Latin) and Belgrade time zone, adb over TCP port 5555
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
+    persist.sys.pcmode.enabled=false \
+    persist.sys.locale=sr-Latn-RS \
+    persist.sys.timezone=Europe/Belgrade \
+    persist.adb.tcp.port=5555
+
+# Own signing keys (directory inside the source tree, outside all repositories)
 ifneq ($(EWAERP_KEYS_DIR),)
 PRODUCT_DEFAULT_DEV_CERTIFICATE := $(EWAERP_KEYS_DIR)/releasekey
 endif

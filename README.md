@@ -9,9 +9,12 @@ of the EWA ERP fork. It contains only configuration; everything is built from so
 * `ewaerp.mk` – product configuration (packages, properties)
 * `BoardConfigEwaerp.mk` – board configuration (kernel options)
 * `kernel/ewaerp.config` – kernel options applied on top of `android-x86_64_defconfig`
+* `overlay/` – resource overlays: navigation bar in the middle, white wallpaper,
+  default settings (no screen timeout, no lock screen), "Based on BlissOS" in About device
 
 Signing keys are not part of this repository. To sign with your own keys, set
-`EWAERP_KEYS_DIR` to a directory with `releasekey`, `platform`, `shared`, `media` and
-`networkstack` keys (see `development/tools/make_key`).
+`EWAERP_KEYS_DIR` to a directory inside the source tree (relative path, required by Soong)
+with `releasekey`, `platform`, `shared`, `media`, `networkstack` and `testkey`
+keys (see `development/tools/make_key`).
 
 License: Apache License 2.0 (see `LICENSE`).
