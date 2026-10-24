@@ -7,7 +7,12 @@ include $(CLEAR_VARS)
 LOCAL_MODULE := RemovePackages
 LOCAL_MODULE_CLASS := APPS
 LOCAL_MODULE_TAGS := optional
+# Command line tools without an open source license: unrar (unRAR license)
+# and 7z/lib7z (p7zip includes RAR code under the same license)
 LOCAL_OVERRIDES_PACKAGES := \
+    7z \
+    lib7z \
+    unrar \
     BasicDreams \
     BlissUpdater \
     BookmarkProvider \
