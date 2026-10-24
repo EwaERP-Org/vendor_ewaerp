@@ -2,6 +2,8 @@
 # An uninstallable module that overrides them, so they are not installed
 # (they were disabled after installation before). Kept: Settings, Files,
 # printing (PrintSpooler), Browser2, launcher, keyboard.
+# Not needed in a virtual machine either: touch screen calibration
+# (TSCalibration2), Terminal, cell broadcast alerts (APEX com.android.cellbroadcast).
 LOCAL_PATH := $(call my-dir)
 include $(CLEAR_VARS)
 LOCAL_MODULE := RemovePackages
@@ -45,10 +47,13 @@ LOCAL_OVERRIDES_PACKAGES := \
     SimpleDeviceConfig \
     SoftAPManager \
     Stk \
+    TSCalibration2 \
+    Terminal \
     Traceur \
     VisualizationWallpapers \
     WallpaperBackup \
     WallpaperCropper \
+    com.android.cellbroadcast \
     messaging
 LOCAL_UNINSTALLABLE_MODULE := true
 LOCAL_CERTIFICATE := PRESIGNED

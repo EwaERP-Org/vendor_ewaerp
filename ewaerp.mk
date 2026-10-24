@@ -12,7 +12,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     sqlite3
 
-# Resource overlays (navigation bar, wallpaper, default settings, About device)
+# Resource overlays (navigation bar, wallpaper, default settings, About device,
+# no videos in Settings)
 PRODUCT_PACKAGE_OVERLAYS += vendor/ewaerp/overlay
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/ewaerp/overlay
 

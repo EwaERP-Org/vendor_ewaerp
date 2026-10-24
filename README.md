@@ -12,7 +12,9 @@ of the EWA ERP fork. It contains only configuration; everything is built from so
 * `webview/` – Android System WebView built from Chromium source (instructions inside)
 * `RemovePackages/` – applications not installed (overrides)
 * `overlay/` – resource overlays: navigation bar in the middle, white wallpaper,
-  default settings (no screen timeout, no lock screen), "Based on BlissOS" in About device
+  default settings (no screen timeout, no lock screen), "Based on BlissOS" in About device,
+  empty videos in Settings (the animations are hidden: H.264 is not shipped, and video
+  in a TextureView breaks virgl rendering on Windows hosts)
 
 Signing keys are not part of this repository. To sign with your own keys, set
 `EWAERP_KEYS_DIR` to a directory inside the source tree (relative path, required by Soong)
