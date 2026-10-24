@@ -1,0 +1,17 @@
+# vendor/ewaerp
+
+Configuration of **EWA Desktop OS**, a build of [BlissOS](https://blissos.org) 14.10.3
+(Android 11) by EWA ERP. EWA Desktop OS is based on BlissOS; see https://blisslabs.org.
+
+This repository is included by `device/generic/common` (`device.mk` and `BoardConfig.mk`)
+of the EWA ERP fork. It contains only configuration; everything is built from source.
+
+* `ewaerp.mk` – product configuration (packages, properties)
+* `BoardConfigEwaerp.mk` – board configuration (kernel options)
+* `kernel/ewaerp.config` – kernel options applied on top of `android-x86_64_defconfig`
+
+Signing keys are not part of this repository. To sign with your own keys, set
+`EWAERP_KEYS_DIR` to a directory with `releasekey`, `platform`, `shared`, `media` and
+`networkstack` keys (see `development/tools/make_key`).
+
+License: Apache License 2.0 (see `LICENSE`).
