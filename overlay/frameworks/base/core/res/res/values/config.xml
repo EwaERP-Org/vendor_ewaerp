@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- EWA Desktop OS: framework defaults -->
+<!-- EWA OS: framework defaults -->
 <resources>
     <!-- No camera on double press of the power button -->
     <bool name="config_cameraDoubleTapPowerGestureEnabled">false</bool>

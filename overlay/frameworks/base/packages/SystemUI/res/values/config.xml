@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- EWA Desktop OS: navigation bar buttons (Back, Home, Recents) in the middle -->
+<!-- EWA OS: navigation bar buttons (Back, Home, Recents) in the middle -->
 <resources>
     <string name="boring_config_navBarLayout" translatable="false">left;back,home,recent;right</string>
 </resources>

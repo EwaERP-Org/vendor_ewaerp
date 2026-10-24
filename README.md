@@ -1,7 +1,7 @@
 # vendor/ewaerp
 
-Configuration of **EWA Desktop OS**, a build of [BlissOS](https://blissos.org) 14.10.3
-(Android 11) by EWA ERP. EWA Desktop OS is based on BlissOS; see https://blisslabs.org.
+Configuration of **EWA OS**, a build of [BlissOS](https://blissos.org) 14.10.3
+(Android 11) by EWA ERP. EWA OS is based on BlissOS; see https://blisslabs.org.
 
 This repository is included by `device/generic/common` (`device.mk` and `BoardConfig.mk`)
 of the EWA ERP fork. It contains only configuration; everything is built from source.

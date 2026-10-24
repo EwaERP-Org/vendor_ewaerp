@@ -1,4 +1,4 @@
-# EWA Desktop OS: applications removed from the image.
+# EWA OS: applications removed from the image.
 # An uninstallable module that overrides them, so they are not installed
 # (they were disabled after installation before). Kept: Settings, Files,
 # printing (PrintSpooler), Browser2, launcher, keyboard.
