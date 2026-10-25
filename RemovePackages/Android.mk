@@ -170,10 +170,6 @@ LOCAL_OVERRIDES_PACKAGES += \
     HarmonyOSSans-Regular.ttf \
     HarmonyOSSans-Thin.ttf \
     HarmonyOSSans-ThinItalic.ttf
-# RTP audio for android.net.rtp (VoIP/SIP): librtp_jni includes an AMR-NB encoder and
-# decoder (patents); EWA OS has no audio device and no SIP calls.
-LOCAL_OVERRIDES_PACKAGES += \
-    librtp_jni
 LOCAL_UNINSTALLABLE_MODULE := true
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_SRC_FILES := /dev/null
