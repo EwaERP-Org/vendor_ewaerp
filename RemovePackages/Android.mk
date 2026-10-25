@@ -172,7 +172,8 @@ LOCAL_OVERRIDES_PACKAGES += \
     HarmonyOSSans-ThinItalic.ttf
 # Styles that were chosen in Blissify (no longer built) and carry names of other brands or
 # systems: volume panel plugins (MIUI, OxygenOS...), navigation bar styles (Asus, Motorola,
-# OnePlus, Samsung...), switch styles (OxygenOS, OnePlus, Telegram...), brightness slider styles,
+# OnePlus, Samsung...), switch styles (OxygenOS, OnePlus, Telegram...) (brightness slider styles:
+# frameworks/base, they are required modules there),
 # "Oneplus Dark" and "Xtended Clear" themes.
 LOCAL_OVERRIDES_PACKAGES += \
     CompactPanel \
@@ -202,10 +203,6 @@ LOCAL_OVERRIDES_PACKAGES += \
     OnePlus \
     Retro \
     Telegram \
-    SliderStyleA12 \
-    SliderStyleAosp \
-    SliderStyleOOS \
-    SliderStyleRUI \
     PrimaryColorOneplusDarkOverlay \
     XtendedClearSystemOverlay \
     XtendedClearSystemUIOverlay

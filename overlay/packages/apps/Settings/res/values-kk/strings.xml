@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EWA OS: the AOSP Kazakh text expanded APN as "Apple ..." -->
+<resources>
+    <string name="error_apn_empty">APN бос болмауы тиіс.</string>
+</resources>

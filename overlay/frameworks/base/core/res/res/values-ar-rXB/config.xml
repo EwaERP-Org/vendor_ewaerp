@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EWA OS: pseudo-locale ar-rXB (generated from the base resources, not from overlays) -->
+<resources>
+    <string name="config_mms_user_agent">EWA OS</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EWA OS: pseudo-locale ar-rXB (generated from the base resources, not from overlays) -->
+<resources>
+    <string name="app_name">Home screen</string>
+    <string name="derived_app_name">Home screen</string>
+</resources>
