@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="bliss_version">Засновано на BlissOS-у (blisslabs.org)</string>
+    <string name="bliss_version_default">14.10.3</string>
     <string name="bliss_device">Уређај</string>
     <string name="bliss_build_type">Статус изградње BlissOS-а</string>
+    <string name="blissify_settings_title">Додатна подешавања</string>
+    <string name="blissify_title">Додатна подешавања</string>
+    <string name="top_lab_title">Додатна подешавања</string>
+    <string name="connected_devices_dashboard_no_driving_mode_no_nfc_summary">Штампање</string>
 </resources>

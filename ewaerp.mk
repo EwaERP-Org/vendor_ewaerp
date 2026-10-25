@@ -13,6 +13,7 @@ PRODUCT_PACKAGES += \
     sqlite3
 
 # Resource overlays (navigation bar, wallpaper, default settings, About device,
+# launcher name, no BlissOS names,
 # no videos in Settings)
 PRODUCT_PACKAGE_OVERLAYS += vendor/ewaerp/overlay
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/ewaerp/overlay
@@ -29,3 +30,20 @@ PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
 ifneq ($(EWAERP_KEYS_DIR),)
 PRODUCT_DEFAULT_DEV_CERTIFICATE := $(EWAERP_KEYS_DIR)/releasekey
 endif
+
+# No Bluetooth (see also RemovePackages and kernel/ewaerp.config)
+PRODUCT_COPY_FILES += \
+    vendor/ewaerp/permissions/ewaos-no-bluetooth.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/ewaos-no-bluetooth.xml
+
+# No ro.bliss.* build properties: EWA OS is based on BlissOS but is not presented
+# as a BlissOS build ("Based on BlissOS" is shown in About device)
+PRODUCT_SYSTEM_PROPERTY_BLACKLIST += \
+    ro.bliss.build \
+    ro.bliss.build.status \
+    ro.bliss.build.timestamp \
+    ro.bliss.build.variant \
+    ro.bliss.changelog.version \
+    ro.bliss.device \
+    ro.bliss.fingerprint \
+    ro.bliss.static.version \
+    ro.bliss.version

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EWA OS: no Bluetooth (there is no Bluetooth stack in the image).
+     tablet_core_hardware.xml declares android.hardware.bluetooth, so it is removed here. -->
+<permissions>
+    <unavailable-feature name="android.hardware.bluetooth" />
+    <unavailable-feature name="android.hardware.bluetooth_le" />
+</permissions>

@@ -55,6 +55,121 @@ LOCAL_OVERRIDES_PACKAGES := \
     WallpaperCropper \
     com.android.cellbroadcast \
     messaging
+# No Bluetooth: there is no Bluetooth hardware in the virtual machine, and the
+# Bluetooth stack (libbluetooth) includes an AAC encoder (patents). Also MIDI over
+# Bluetooth and the A2DP audio HAL.
+LOCAL_OVERRIDES_PACKAGES += \
+    Bluetooth \
+    BluetoothMidiService \
+    audio.a2dp.default
+# Themes not used by EWA OS that carry BlissOS, LineageOS or other brand names:
+# BlissOS accent colors, accent colors named after other brands, the "Bliss Black"
+# primary color, BlissOS status bar icon shapes, OmniStyle, LineageOS themes.
+LOCAL_OVERRIDES_PACKAGES += \
+    AccentBliss \
+    AccentBlueMonday \
+    AccentBubblegumPink \
+    AccentBurningRed \
+    AccentCandyRed \
+    AccentDeadRed \
+    AccentDeepOrange \
+    AccentDeepPurple \
+    AccentDiffDayGreen \
+    AccentDreamyPurple \
+    AccentDuskPurple \
+    AccentExtendedGreen \
+    AccentFlare \
+    AccentFootprintPurple \
+    AccentFrenchBleu \
+    AccentFromHell \
+    AccentGoldenShower \
+    AccentHazedPink \
+    AccentHeirloomBleu \
+    AccentHolillusion \
+    AccentIllusionsPurple \
+    AccentJadeGreen \
+    AccentManiaAmber \
+    AccentMisticBrown \
+    AccentMoveMint \
+    AccentNewHouseOrange \
+    AccentNotImpPurple \
+    AccentObfusBleu \
+    AccentOrangeCoral \
+    AccentPaleBlue \
+    AccentPaleRed \
+    AccentPixel \
+    AccentPureLust \
+    AccentQuepal \
+    AccentRottenOrange \
+    AccentSeasideMint \
+    AccentShadesOfGrey \
+    AccentSincityRed \
+    AccentSluttyPink \
+    AccentSmokingGreen \
+    AccentSublime \
+    AccentTeal \
+    AccentTruFilPink \
+    AccentWarmthOrange \
+    AccentWhite \
+    AndroidOneGreen \
+    AospaGreen \
+    CocaColaRed \
+    DiscordPurple \
+    FacebookBlue \
+    InstagramCerise \
+    JollibeeCrimson \
+    MonsterEnergyGreen \
+    NextbitMint \
+    OneplusRed \
+    PepsiBlue \
+    PocophoneYellow \
+    RazerGreen \
+    SamsungBlue \
+    SpotifyGreen \
+    StarbucksGreen \
+    TwitchPurple \
+    TwitterBlue \
+    XboxGreen \
+    XiaomiOrange \
+    PrimaryColorBlissBlackOverlay \
+    BarsSignalOverlay \
+    BarsWiFiOverlay \
+    InsideSignalOverlay \
+    InsideWiFiOverlay \
+    RoundSignalOverlay \
+    RoundWiFiOverlay \
+    SneakySignalOverlay \
+    SneakyWiFiOverlay \
+    StrokeSignalOverlay \
+    StrokeWiFiOverlay \
+    WavySignalOverlay \
+    WavyWiFiOverlay \
+    XperiaSignalOverlay \
+    XperiaWiFiOverlay \
+    ZigZagSignalOverlay \
+    ZigZagWiFiOverlay \
+    OmniStyle \
+    LineageThemesStub \
+    LineageBlackTheme \
+    LineageLatoFont \
+    LineageNavigationBarNoHint \
+    LineageRubikFont
+# HarmonyOS Sans font: HarmonyOS Sans Fonts License Agreement (revocable, no
+# modifications allowed), not an open source license.
+LOCAL_OVERRIDES_PACKAGES += \
+    FontHarmonyOSSansOverlay \
+    HarmonyOSSans-Black.ttf \
+    HarmonyOSSans-BlackItalic.ttf \
+    HarmonyOSSans-Bold.ttf \
+    HarmonyOSSans-BoldItalic.ttf \
+    HarmonyOSSans-Italic.ttf \
+    HarmonyOSSans-Light.ttf \
+    HarmonyOSSans-LightItalic.ttf \
+    HarmonyOSSans-Medium.ttf \
+    HarmonyOSSans-MediumItalic.ttf \
+    HarmonyOSSans-Regular.ttf \
+    HarmonyOSSans-Thin.ttf \
+    HarmonyOSSans-ThinItalic.ttf
 LOCAL_UNINSTALLABLE_MODULE := true
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_SRC_FILES := /dev/null

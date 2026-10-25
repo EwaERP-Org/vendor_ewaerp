@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EWA OS: launcher name without "Bliss" -->
+<resources>
+    <string name="derived_app_name">Home screen</string>
+</resources>
