@@ -8,4 +8,19 @@
     <string name="blissify_title">Dodatna podešavanja</string>
     <string name="top_lab_title">Dodatna podešavanja</string>
     <string name="connected_devices_dashboard_no_driving_mode_no_nfc_summary">Štampanje</string>
+    <string name="top_about_title">O tabletu</string>
+    <string name="top_accounts_title">Nalozi</string>
+    <string name="top_apps_title">Aplikacije i obaveštenja</string>
+    <string name="top_battery_title">Baterija</string>
+    <string name="top_connected_title">Povezani uređaji</string>
+    <string name="top_themes_title">Teme</string>
+    <string name="top_display_title">Ekran</string>
+    <string name="top_privacy_title">Privatnost</string>
+    <string name="top_security_title">Bezbednost</string>
+    <string name="top_sound_title">Zvuk i vibracija</string>
+    <string name="top_storage_title">Memorijski prostor</string>
+    <string name="top_system_title">Sistem</string>
+    <string name="top_accessibility_title">Pristupačnost</string>
+    <string name="top_network_title">Mreža i internet</string>
+    <string name="top_location_title">Lokacija</string>
 </resources>

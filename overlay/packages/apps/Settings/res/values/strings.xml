@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- EWA OS: About device, no BlissOS names, no Bluetooth -->
+<!-- EWA OS: About device, no BlissOS names, no Bluetooth (Serbian titles of the pages in values-sr*) -->
 <resources>
     <string name="bliss_version">Based on BlissOS (blisslabs.org)</string>
     <!-- Version of BlissOS that EWA OS is based on (there are no ro.bliss.* properties) -->
