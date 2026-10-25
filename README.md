@@ -13,7 +13,7 @@ of the EWA ERP fork. It contains only configuration; everything is built from so
   (no KernelSU, no Bluetooth)
 * `webview/` – Android System WebView built from Chromium source (instructions inside)
 * `RemovePackages/` – applications not installed (overrides): among them Bluetooth,
-  themes with BlissOS, LineageOS or other brand names, and the HarmonyOS Sans font
+  themes and styles with BlissOS, LineageOS or other brand names, and the HarmonyOS Sans font
   (not under an open source license)
 * `permissions/` – no Bluetooth features
 * `overlay/` – resource overlays: navigation bar in the middle, white wallpaper,

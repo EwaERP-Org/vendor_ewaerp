@@ -170,6 +170,45 @@ LOCAL_OVERRIDES_PACKAGES += \
     HarmonyOSSans-Regular.ttf \
     HarmonyOSSans-Thin.ttf \
     HarmonyOSSans-ThinItalic.ttf
+# Styles that were chosen in Blissify (no longer built) and carry names of other brands or
+# systems: volume panel plugins (MIUI, OxygenOS...), navigation bar styles (Asus, Motorola,
+# OnePlus, Samsung...), switch styles (OxygenOS, OnePlus, Telegram...), brightness slider styles,
+# "Oneplus Dark" and "Xtended Clear" themes.
+LOCAL_OVERRIDES_PACKAGES += \
+    CompactPanel \
+    MiuiCompactPanel \
+    OosPanel \
+    OreoPanel \
+    P404Panel \
+    ShapeShiftPanel \
+    TiledPanel \
+    NavbarAndroidOverlay \
+    NavbarAsusOverlay \
+    NavbarMotoOverlay \
+    NavbarNexusOverlay \
+    NavbarOldOverlay \
+    NavbarOnePlusOverlay \
+    NavbarOneUiOverlay \
+    NavbarSammyOverlay \
+    NavbarStockOverlay \
+    NavbarTecnoCamonOverlay \
+    AOSP \
+    AndroidS \
+    Contained \
+    Fluid \
+    MD2 \
+    Narrow \
+    OOS \
+    OnePlus \
+    Retro \
+    Telegram \
+    SliderStyleA12 \
+    SliderStyleAosp \
+    SliderStyleOOS \
+    SliderStyleRUI \
+    PrimaryColorOneplusDarkOverlay \
+    XtendedClearSystemOverlay \
+    XtendedClearSystemUIOverlay
 LOCAL_UNINSTALLABLE_MODULE := true
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_SRC_FILES := /dev/null

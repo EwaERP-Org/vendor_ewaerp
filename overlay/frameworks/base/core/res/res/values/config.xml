@@ -3,4 +3,6 @@
 <resources>
     <!-- No camera on double press of the power button -->
     <bool name="config_cameraDoubleTapPowerGestureEnabled">false</bool>
+    <!-- MMS user agent (vendor/overlays sets "LineageOS") -->
+    <string name="config_mms_user_agent">EWA OS</string>
 </resources>

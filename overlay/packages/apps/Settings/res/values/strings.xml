@@ -1,15 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- EWA OS: About device, no BlissOS names, no Bluetooth (Serbian titles of the pages in values-sr*) -->
+<!-- EWA OS: About device, no Bluetooth (Serbian titles of the pages in values-sr*) -->
 <resources>
     <string name="bliss_version">Based on BlissOS (blisslabs.org)</string>
     <!-- Version of BlissOS that EWA OS is based on (there are no ro.bliss.* properties) -->
     <string name="bliss_version_default">14.10.3</string>
     <string name="bliss_device">Device</string>
-    <string name="bliss_build_type">BlissOS build status</string>
-    <!-- Blissify is not on the main page; this name is only seen in search results -->
-    <string name="blissify_settings_title">Additional settings</string>
-    <string name="blissify_title">Additional settings</string>
-    <string name="top_lab_title">Additional settings</string>
+    <string name="bliss_build_type">Build status</string>
     <!-- Connected devices without Bluetooth -->
     <string name="connected_devices_dashboard_no_driving_mode_no_nfc_summary">Printing</string>
 </resources>

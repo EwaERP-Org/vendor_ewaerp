@@ -3,10 +3,7 @@
     <string name="bliss_version">Zasnovano na BlissOS-u (blisslabs.org)</string>
     <string name="bliss_version_default">14.10.3</string>
     <string name="bliss_device">Uređaj</string>
-    <string name="bliss_build_type">Status izgradnje BlissOS-a</string>
-    <string name="blissify_settings_title">Dodatna podešavanja</string>
-    <string name="blissify_title">Dodatna podešavanja</string>
-    <string name="top_lab_title">Dodatna podešavanja</string>
+    <string name="bliss_build_type">Status izgradnje</string>
     <string name="connected_devices_dashboard_no_driving_mode_no_nfc_summary">Štampanje</string>
     <string name="top_about_title">O tabletu</string>
     <string name="top_accounts_title">Nalozi</string>
