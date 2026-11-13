@@ -20,4 +20,19 @@
     <string name="top_accessibility_title">Pristupačnost</string>
     <string name="top_network_title">Mreža i internet</string>
     <string name="top_location_title">Lokacija</string>
+    <!-- Battery page (BlissOS strings without a Serbian translation) -->
+    <string name="battery_saver_category_title">Ušteda baterije</string>
+    <string name="battery_usage_category_title">Potrošnja baterije</string>
+    <string name="battery_health_category_title">Stanje baterije</string>
+    <string name="battery_temp_title">Temperatura baterije</string>
+    <string name="battery_charge_cycles">Završeni ciklusi punjenja</string>
+    <string name="designed_battery_capacity">Projektovani kapacitet baterije</string>
+    <string name="current_battery_capacity">Trenutni kapacitet baterije</string>
+    <string name="smart_features_category_title">Pametne funkcije</string>
+    <string name="smart_charging_title">Pametno punjenje</string>
+    <string name="smart_charging_summary">Podesite najviši nivo punjenja</string>
+    <string name="smart_cutoff_title">Pametni prekid punjenja</string>
+    <string name="smart_cutoff_summary">Podesite najvišu temperaturu</string>
+    <string name="battery_stats_reset">Poništi statistiku</string>
+    <string name="battery_stats_message">Ovo će obrisati statistiku potrošnje baterije. Želite li da nastavite?</string>
 </resources>
