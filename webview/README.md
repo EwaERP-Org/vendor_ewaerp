@@ -3,7 +3,8 @@
 Android System WebView (`com.android.webview`) built from Chromium source, Chromium
 version **156.0.8078.48**, without proprietary codecs (H.264, AAC) and without Google API keys.
 
-1. Get the source (depot_tools, see `webview-1-preuzimanje.sh` in the EWA OS build instructions):
+1. Get the source with depot_tools (see the build instructions in the README of
+   https://github.com/EwaERP-Org/EwaOS):
    `gclient sync --nohooks --no-history -r src@refs/tags/156.0.8078.48` with `target_os = ["android"]`
 2. `build/install-build-deps.sh --android`, then `gclient runhooks`
 3. `gn gen out/ewaerp-webview` with `args.gn` from this directory
