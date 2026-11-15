@@ -16,6 +16,13 @@ of the EWA ERP fork. It contains only configuration; everything is built from so
   themes and styles with BlissOS, LineageOS or other brand names, and the HarmonyOS Sans font
   (not under an open source license)
 * `permissions/` – no Bluetooth features
+* `build/tasks/ewaerp-notices.mk`, `build/tools/ewaerp_notices.py` – a complete `NOTICE.html`:
+  Android 11 takes the NOTICE file of a module only from the module's own directory, so files of
+  modules in subdirectories of their project, of projects with only a `COPYING` file and of
+  `PRODUCT_COPY_FILES` had no entry; they get the license of the nearest directory with a license
+  file, up to the root of their project
+* `licenses/GPL-2.0.txt` – the text of the GNU General Public License, version 2, for the notices
+  of projects that have only a `MODULE_LICENSE_GPL` file
 * `overlay/` – resource overlays: navigation bar in the middle, white wallpaper,
   default settings (no screen timeout, no lock screen), "Based on BlissOS" in About device,
   launcher named "Home screen", empty videos in Settings (the animations are hidden: H.264
@@ -26,4 +33,5 @@ Signing keys are not part of this repository. To sign with your own keys, set
 with `releasekey`, `platform`, `shared`, `media`, `networkstack` and `testkey`
 keys (see `development/tools/make_key`).
 
-License: Apache License 2.0 (see `LICENSE`).
+License: MIT (see `LICENSE`), except `licenses/GPL-2.0.txt`, which is the text of the GNU GPL
+version 2. Until 2026-11 this repository was under the Apache License 2.0.
