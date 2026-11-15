@@ -5,7 +5,8 @@
 # external/e2fsprogs/e2fsck), projects with only a COPYING file and files installed with PRODUCT_COPY_FILES
 # therefore had no entry in NOTICE.html. For every file of the image without an entry, ewaerp_notices.py takes
 # the license of the module (or of the copied file) from the nearest directory with a license file, from the
-# module directory up to the root of its project. The kernel modules get the kernel license in
+# module directory up to the root of its project; symlinks and files of post-install commands get the notice
+# of their target or of the project that installs them. The kernel modules get the kernel license in
 # device/generic/common/build/tasks/kernel.mk.
 #
 # build/make/core/Makefile includes this file after ALL_DEFAULT_INSTALLED_MODULES holds the final list of
@@ -41,10 +42,13 @@ $(file >$(EWAERP_NOTICES_LIST).tmp,$(_ewaerp_notice_entries))
 $(shell if [ -f $(EWAERP_NOTICES_LIST).tmp ]; then if cmp -s $(EWAERP_NOTICES_LIST).tmp $(EWAERP_NOTICES_LIST); \
   then rm -f $(EWAERP_NOTICES_LIST).tmp; else mv -f $(EWAERP_NOTICES_LIST).tmp $(EWAERP_NOTICES_LIST); fi; fi)
 
-$(EWAERP_NOTICES_STAMP): $(EWAERP_NOTICES_LIST) $(EWAERP_NOTICES_TOOL) $(wildcard vendor/ewaerp/licenses/*)
+# after all files are installed (files of post-install commands and symlinks included); the NOTICE files
+# themselves depend on this stamp
+$(EWAERP_NOTICES_STAMP): $(EWAERP_NOTICES_LIST) $(EWAERP_NOTICES_TOOL) $(wildcard vendor/ewaerp/licenses/*) \
+    $(filter-out %/NOTICE.html.gz %/NOTICE.xml.gz,$(filter $(TARGET_OUT)/% $(TARGET_ROOT_OUT)/%,$(ALL_DEFAULT_INSTALLED_MODULES)))
 	@echo "EWA OS: notices for files without one: $(EWAERP_NOTICES_LIST)"
 	$(hide) python3 $(EWAERP_NOTICES_TOOL) $(EWAERP_NOTICES_LIST) $(TARGET_OUT_NOTICE_FILES)/src vendor/ewaerp/licenses \
-	    > $(TARGET_OUT_INTERMEDIATES)/ewaerp-notices.log
+	    $(PRODUCT_OUT) > $(TARGET_OUT_INTERMEDIATES)/ewaerp-notices.log
 	$(hide) tail -n 4 $(TARGET_OUT_INTERMEDIATES)/ewaerp-notices.log
 	$(hide) touch $@
 
