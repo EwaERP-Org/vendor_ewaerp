@@ -1,4 +1,4 @@
-# EWA OS: Android System WebView (com.android.webview) iz Chromium koda
+# EWA OS: Android System WebView (com.android.webview) built from Chromium source
 target_os = "android"
 target_cpu = "x64"
 is_debug = false

@@ -3,12 +3,16 @@
 Android System WebView (`com.android.webview`) built from Chromium source, Chromium
 version **156.0.8078.48**, without proprietary codecs (H.264, AAC) and without Google API keys.
 
-1. Get the source with depot_tools (see the build instructions in the README of
-   https://github.com/EwaERP-Org/EwaOS):
-   `gclient sync --nohooks --no-history -r src@refs/tags/156.0.8078.48` with `target_os = ["android"]`
-2. `build/install-build-deps.sh --android`, then `gclient runhooks`
-3. `gn gen out/ewaerp-webview` with `args.gn` from this directory
-   (Linux sysroots: `build/linux/sysroot_scripts/install-sysroot.py --arch=amd64` and `--arch=i386`)
-4. `autoninja -C out/ewaerp-webview system_webview_64_32_apk` (64-bit primary, 32-bit secondary ABI)
-5. Copy `out/ewaerp-webview/apks/SystemWebView6432.apk` to `vendor/ewaerp-webview/webview.apk`
-   in the Android tree. The Android build signs it with the platform release key.
+The scripts that build it are in `scripts/webview/` of https://github.com/EwaERP-Org/EwaOS:
+
+1. `1-fetch.sh 156.0.8078.48` – depot_tools and the Chromium source at this tag
+   (`gclient sync --nohooks --no-history -r src@refs/tags/156.0.8078.48`, `target_os = ["android"]`)
+2. `2-build-deps.sh` (as root) – `build/install-build-deps.sh --android`
+3. `3-build.sh` – `gclient runhooks`, the Linux sysroots, `gn gen out/ewaerp-webview` with `args.gn`
+   from this directory and `autoninja -C out/ewaerp-webview system_webview_64_32_apk`
+   (64-bit primary, 32-bit secondary ABI)
+4. `4-install.sh <android tree>` – copies `out/ewaerp-webview/apks/SystemWebView6432.apk` to
+   `vendor/ewaerp-webview/webview.apk` and writes `vendor/ewaerp-webview/NOTICE` with the licenses
+   of all Chromium components of the APK (`tools/licenses/licenses.py license_file --format notice
+   --gn-target //android_webview:system_webview_64_32_apk`). The Android build signs the APK with
+   the platform release key and puts the NOTICE into `NOTICE.html`.
